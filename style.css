@@ -1,0 +1,53 @@
+body{
+    background-color: rgb(249, 250, 250);
+}
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(167, 209, 236);
+    color: white;
+}
+header{
+    background-color: rgb(2, 41, 65);
+    color: rgb(white);
+    padding: 50px 20px;
+     text-align: center;
+}
+section{
+    padding: 20px 40px;
+    max-width: 800px;
+    margin:auto;
+    background-color: rgb(14, 14, 14);
+    border-radius: 10px;
+    margin-bottom: 20px;
+
+}
+h1,h2{
+    color: rgb(252, 254, 255);
+}
+
+a{
+    color: rgb(245, 244, 244);
+    text-decoration: none;
+a:hover {
+    text-decoration: underline;
+}
+
+footer{
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+.foto-perfil{
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid white;
+    margin-bottom: 20px;
+}
